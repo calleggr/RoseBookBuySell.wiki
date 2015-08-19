@@ -23,13 +23,14 @@ Welcome to the RoseBookBuySell wiki!
 ## Start MySQL:
     $ mysql.server start
 
-## Running the backend
-download or clone the repo and make sure you're in its directory
-make sure MySQL is running
-run the following commands:
-    `$ rake db:create`
-    `$ rake db:migrate`
-    `$ rails s`
-the server should now be running at localhost:3000
-to view the available routes type the following command:
-    `$ rake routes`
+## Running the backend:
+
+* download or clone the repo and make sure you're in its directory
+* make sure MySQL is running
+* run the following commands:
+*     `$ rake db:create`
+*     `$ rake db:migrate`
+*     `$ rails s`
+* the server should now be running at localhost:3000
+* to view the available routes type the following command:
+*     `$ rake routes`
