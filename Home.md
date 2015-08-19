@@ -1,5 +1,5 @@
 Welcome to the RoseBookBuySell wiki!
-# Getting the app up and running
+# Getting the backend up and running
 
 ### Things you will need to install
 * homebrew
@@ -23,7 +23,7 @@ Welcome to the RoseBookBuySell wiki!
 ## Start MySQL:
     $ mysql.server start
 
-## Running the app
+## Running the backend
 * download or clone the repo and make sure you're in its directory
 * make sure MySQL is running
 * run the following commands:
