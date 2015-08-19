@@ -8,7 +8,7 @@ Welcome to the RoseBookBuySell wiki!
 * rails 3
 
 ## Installing homebrew:
-    follow these [steps](https://github.com/Homebrew/homebrew/blob/master/share/doc/homebrew/Installation.md#installation)
+    follow these steps: https://github.com/Homebrew/homebrew/blob/master/share/doc/homebrew/Installation.md#installation
 
 ## Install Apple GCC 4.2:
     $ brew install apple-gcc42
